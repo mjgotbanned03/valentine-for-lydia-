@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#13070e">
+<title>For Lydia ♥</title>
+<style>
+:root{--pink:#ff5c91;--rose:#ffb4ca;--ink:#13070e;--panel:#24101b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0,#55152f 0,#210b17 42%,var(--ink) 78%);color:#fff2f6;font-family:Georgia,serif;min-height:100vh;overflow-x:hidden}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 7%;font:700 11px Arial;letter-spacing:2px;color:var(--rose)}nav a{color:#e6b9c8;text-decoration:none;margin-left:18px}
+.hero{min-height:82vh;display:grid;place-items:center;text-align:center;padding:55px 20px;position:relative}
+.eyebrow{font:700 11px Arial;letter-spacing:5px;text-transform:uppercase;color:var(--rose)}
+h1{font-size:clamp(64px,13vw,125px);line-height:.86;margin:25px 0;background:linear-gradient(120deg,#fff,#ffc1d3,#ff5c91);background-clip:text;-webkit-background-clip:text;color:transparent}
+.sub{font:15px/1.8 Arial;color:#e5c4ce;max-width:490px;margin:0 auto 28px}
+.btn{border:0;border-radius:50px;background:var(--pink);color:#260b17;padding:15px 25px;font-weight:800;cursor:pointer;box-shadow:0 0 30px #ff5c9160;transition:.2s}.btn:hover{transform:translateY(-3px)}
+.float{position:absolute;color:#ff6b9b;opacity:.24;font-size:50px;animation:drift 6s ease-in-out infinite}.f1{top:20%;left:10%}.f2{right:12%;top:60%;animation-delay:1s}.f3{bottom:12%;left:20%;animation-delay:2s}@keyframes drift{50%{transform:translateY(-22px) rotate(12deg)}}
+section{max-width:900px;margin:auto;padding:70px 7%}.heading{text-align:center;font-size:clamp(30px,5vw,45px);margin:0 0 12px}.muted{text-align:center;color:#cba9b6;font:14px Arial;margin:0 0 30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:15px}.card{background:linear-gradient(145deg,#321526,#1b0b14);border:1px solid #8a365470;border-radius:20px;padding:24px;text-align:center}.emoji{font-size:35px}.card h3{margin:12px 0 8px}.card p{font:13px/1.65 Arial;color:#cba9b6;margin:0}
+.panel{background:#fff0f4;color:#391426;border-radius:8px;padding:35px 28px;text-align:center;max-width:650px;margin:auto;box-shadow:0 20px 60px #0008;transform:rotate(-.5deg)}.panel h2{font-size:34px;margin:8px 0 14px}.panel p{font:15px/1.8 Arial}
+#secret{display:none;color:#a52d5c;font-style:italic;margin-top:18px}
+.ask{text-align:center;background:linear-gradient(145deg,#2d1020,#190a13);border:1px solid #74304b;border-radius:25px;padding:35px 20px}.ask h2{font-size:clamp(28px,5vw,42px);margin:0 0 10px}.ask p{font:14px Arial;color:#d8b5c2}.answers{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:22px}.yes{background:var(--pink);color:#240a15}.no{background:#402033;color:#ffe5ed;border:1px solid #75435b}.response{min-height:25px;margin-top:20px!important;color:#ffb4ca!important}
+.count{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.unit{background:#2a1020;border:1px solid #73334e;border-radius:14px;padding:14px 18px;min-width:72px;text-align:center}.unit strong{display:block;font-size:26px;color:#ff9fbd}.unit span{font:10px Arial;letter-spacing:1px;color:#cba9b6}
+footer{text-align:center;padding:35px 15px;color:#a98694;font:10px Arial;letter-spacing:2px}
+@media(max-width:520px){nav{padding:18px 5%}nav a{margin-left:10px;font-size:9px}.hero{min-height:72vh}}
+</style>
+</head>
+<body>
+<nav><div>♥ A LITTLE NOTE</div><div><a href="#moments">MOMENTS</a><a href="#question">QUESTION</a></div></nav>
+<main>
+<header class="hero">
+<span class="float f1">♥</span><span class="float f2">♡</span><span class="float f3">♥</span>
+<div><div class="eyebrow">A little something for</div><h1>Lydia</h1><p class="sub">Some people make ordinary days feel a little more special. This little corner of the internet is just for you. 💗</p><a href="#question"><button class="btn">There's a question for you ♥</button></a></div>
+</header>
+<section id="moments"><h2 class="heading">A few lovely things</h2><p class="muted">Because the little things deserve a little appreciation.</p>
+<div class="grid">
+<div class="card"><div class="emoji">🌹</div><h3>Sweet moments</h3><p>Here's to memories that bring a smile every time.</p></div>
+<div class="card"><div class="emoji">✨</div><h3>Your sparkle</h3><p>Keep being wonderfully and unapologetically you.</p></div>
+<div class="card"><div class="emoji">💌</div><h3>This little note</h3><p>A small reminder that you are appreciated.</p></div>
+</div></section>
+<section><div class="panel"><div style="font-size:30px">♡</div><h2>Dear Lydia,</h2><p>Wishing you a day filled with happiness, laughter, lovely surprises and moments worth remembering. May you always feel appreciated, celebrated and surrounded by kindness.</p><button class="btn" id="reveal">Open one more message</button><p id="secret">You deserve all the good things life has to offer. Happy Valentine's Day! 💗</p></div></section>
+<section id="question"><div class="ask"><div class="eyebrow">One important question</div><h2>Lydia, will you be my Valentine?</h2><p>Choose wisely… there's only one answer I'm hoping for 😉</p><div class="answers"><button class="btn yes" id="yes">YES! 💖</button><button class="btn no" id="no">No 🙈</button></div><p class="response" id="response" aria-live="polite"></p></div></section>
+<section><h2 class="heading">Counting down to Valentine's</h2><p class="muted">February 14, 2027</p><div class="count"><div class="unit"><strong id="days">--</strong><span>DAYS</span></div><div class="unit"><strong id="hours">--</strong><span>HOURS</span></div><div class="unit"><strong id="mins">--</strong><span>MINUTES</span></div><div class="unit"><strong id="secs">--</strong><span>SECONDS</span></div></div></section>
+</main><footer>MADE WITH ♥ JUST FOR LYDIA</footer>
+<script>
+document.getElementById('reveal').addEventListener('click',()=>{document.getElementById('secret').style.display='block';document.getElementById('reveal').textContent='Message opened ♥';});
+document.getElementById('yes').addEventListener('click',()=>{document.getElementById('response').textContent='YAY! 💗 You just made this page extra special!';});
+document.getElementById('no').addEventListener('click',()=>{document.getElementById('response').textContent='Haha, are you sure? Give that YES button another thought 😄';});
+function tick(){const target=new Date('2027-02-14T00:00:00');let d=Math.max(0,target-new Date());const vals=[Math.floor(d/86400000),Math.floor(d/3600000)%24,Math.floor(d/60000)%60,Math.floor(d/1000)%60];['days','hours','mins','secs'].forEach((id,i)=>document.getElementById(id).textContent=String(vals[i]).padStart(2,'0'));}tick();setInterval(tick,1000);
+</script>
+</body></html>
